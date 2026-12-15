@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Remove="Domain\VO\sysRobot\**" />
+    <Compile Remove="Domain\VO\新文件夹1\**" />
+    <EmbeddedResource Remove="Domain\VO\sysRobot\**" />
+    <EmbeddedResource Remove="Domain\VO\新文件夹1\**" />
+    <None Remove="Domain\VO\sysRobot\**" />
+    <None Remove="Domain\VO\新文件夹1\**" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Core" Version="2.2.5" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <PackageReference Include="System.Collections" Version="4.3.0" />
+    <PackageReference Include="System.Diagnostics.Debug" Version="4.3.0" />
+    <PackageReference Include="System.IO.FileSystem.Primitives" Version="4.3.0" />
+    <PackageReference Include="System.Runtime.Extensions" Version="4.3.0" />
+    <PackageReference Include="System.Runtime.Handles" Version="4.3.0" />
+    <PackageReference Include="System.Runtime.InteropServices" Version="4.3.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Domain\VO\" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\JshRCSWebApi.Util\JshRCSWebApi.Util.csproj" />
+  </ItemGroup>
+</Project>

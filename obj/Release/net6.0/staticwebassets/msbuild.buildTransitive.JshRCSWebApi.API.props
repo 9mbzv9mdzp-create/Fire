@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\buildMultiTargeting\JshRCSWebApi.API.props" />
-</Project>
