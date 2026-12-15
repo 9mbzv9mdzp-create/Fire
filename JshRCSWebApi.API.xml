@@ -1,0 +1,1119 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>JshRCSWebApi.API</name>
+    </assembly>
+    <members>
+        <member name="M:BaseController.GetUser(System.String)">
+            <summary>
+            获取当前User信息
+            </summary>
+            <param name="field">字段</param>
+            <returns></returns>
+        </member>
+        <member name="M:BaseController.GetUserID">
+            <summary>
+            获取当前User的ID
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.Dispatcher.DispatcherController.StartDispatcherAsync">
+            <summary>
+            开启调度器
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.Dispatcher.DispatcherController.StopDispatcherAsync">
+            <summary>
+            关闭调度器
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.AreaController.AddArea(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.AddAreaDTO)">
+            <summary>
+            新增区域
+            </summary>
+            <param name="areaDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.AreaController.UpdateArea(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.UpdateAreaDTO)">
+            <summary>
+            修改区域
+            </summary>
+            <param name="areaDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.AreaController.DeleteArea(System.Int64)">
+            <summary>
+            删除区域
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.AreaController.GetAreaList(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.SearchAreaDTO)">
+            <summary>
+            获取区域列表
+            </summary>
+            <param name="searchAreaDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SysSence.SceneController.AddScene(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.AddSenceDTO)">
+            <summary>
+            新增场景
+            </summary>
+            <param name="senceDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SysSence.SceneController.DeleteScene(System.Int64)">
+            <summary>
+            删除场景
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SysSence.SceneController.UpdateScene(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.UpdateSenceDTO)">
+            <summary>
+            更新场景
+            </summary>
+            <param name="updateSenceDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SysSence.SceneController.GetSceneList(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.SearchSenceDTO)">
+            <summary>
+            查询场景集合
+            </summary>
+            <param name="searchSenceDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SysSence.SceneController.GetAreaOfSceneRelevanceList">
+            <summary>
+            获取场景相关联的区域
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.AddSiteArea(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.AddSiteAreaDTO)">
+            <summary>
+            新增站点
+            </summary>
+            <param name="addSiteAreaDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.UpdateSiteArea(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.UpdateSiteAreaDTO)">
+            <summary>
+            修改站点
+            </summary>
+            <param name="updateSiteAreaDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.DeleteSiteArea(System.String)">
+            <summary>
+            删除站点
+            </summary>
+            <param name="saCode"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.GetNodesAndEdgesList(System.Int32)">
+            <summary>
+            获取节集（nodes）与边集（edges）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.GetSiteAreaInfoList">
+            <summary>
+            获取站点信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.GetSiteInfoBySaCode(System.String)">
+            <summary>
+            根据站点编码获取站点信息
+            </summary>
+            <param name="Sacode">站点编码</param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.SaveNodesAndEgdesInfo(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.SaveNodesAndEdgesDTO)">
+            <summary>
+            保存节点与边信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.SaveSiteStationsAndEdgesInfo(JshRCSWebApi.Infrastructure.Domain.VO.XianGong.RobotState.robot_status_station_VO)">
+            <summary>
+            保存节点与边信息（站点、连接信息和权值） 车扫图生成站点使用
+            </summary>
+            <param name="saveSiteStationsAndEdgesDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.GetGraphInfoByScId(System.Int32)">
+            <summary>
+            获取场景地图详情（根据场景Id）
+            </summary>
+            <param name="Id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.InitGraph">
+            <summary>
+            手动初始化图（当改变地图元素时）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.DeleteNodesByIds(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.DeleteNodesByIdsDTO)">
+            <summary>
+            根据站点编码集合批量删除节点
+            </summary>
+            <param name="deleteNodesByIdsDto"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.JudgeSiteAreaIsHave(System.String)">
+            <summary>
+            判断该站点是否存在
+            </summary>
+            <param name="saCode"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.UpdateNodesConnections(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.UpdateNodesConnectionsDTO)">
+            <summary>
+            批量更新站点的连接
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteAreaController.LoadStationsInfoByWCS(System.Int32)">
+            <summary>
+            加载地图中的站点信息（调用WCS接口）
+            </summary>
+            <param name="SId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteTypeController.AddSiteType(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.AddSiteTypeDTO)">
+            <summary>
+            新增站点类型
+            </summary>
+            <param name="addSiteTypeDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteTypeController.DeleteSiteType(System.Int64)">
+            <summary>
+            删除站点
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteTypeController.UpdateSiteType(JshRCSWebApi.Infrastructure.Domain.DTO.SysArea.UpdateSiteTypeDTO)">
+            <summary>
+            更新站点类型
+            </summary>
+            <param name="updateSiteTypeDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysArea.SiteTypeController.GetSiteTypeList">
+            <summary>
+            获取各种类型的站点集合(站点、障碍物)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.OtherDeviceController.AddOtherDevice(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.AddOtherDeviceDTO)">
+            <summary>
+            添加设备信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.OtherDeviceController.DeleteOtherDevice(System.Int64)">
+            <summary>
+            删除设备信息
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.OtherDeviceController.UpdateOtherDevice(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.UpdateOtherDeviceDTO)">
+            <summary>
+            修改设备信息
+            </summary>
+            <param name="updateRobotDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.OtherDeviceController.GetOtherDeviceList(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.SelectOtherDeviceDTO)">
+            <summary>
+            获取设备列表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.OtherDeviceController.GetCharingDeviceDetailedDataList">
+            <summary>
+            获取充电桩详细数据集合
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.AddRobot(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.AddRobotDTO)">
+            <summary>
+            添加AGV设备信息
+            </summary>
+            <param name="addRobotDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.DeleteRobot(System.Int64)">
+            <summary>
+            删除AGV设备信息
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.GetRobotList(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.SearchRobotDTO)">
+            <summary>
+            加载AGV设备信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.GetRobotNodeList(System.Int32)">
+            <summary>
+            获取机器人节点信息（G6）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.GetIdleRobotList(System.Int32)">
+            <summary>
+            获取空闲车辆
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.UpdateScenRobot(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.UpdateScenRobotDTO)">
+            <summary>
+            绑定车辆对应的场景信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.PauseVehicleByNo(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.VehicleInfoDTO)">
+            <summary>
+            暂停行驶
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.SetVehicleByNo(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.VehicleInfoDTO)">
+            <summary>
+            继续行驶
+            </summary>
+            <param name="vehicleInfoDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.GetCurrAndNextStationInfoByVNo(System.String)">
+            <summary>
+            获取车辆当前所处站点与下一站的信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.GetVehicleList">
+            <summary>
+            获取车辆信息集合
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.RobotController.ModifyVehicleStatus(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.VehicleInfoDTO)">
+            <summary>
+            修改车辆状态
+            </summary>
+            <param name="vehicleInfoDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.DeleteTask(System.Int64)">
+            <summary>
+            删除任务
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.UpdateTask(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.UpdateTaskDTO)">
+            <summary>
+            修改任务
+            </summary>
+            <param name="updateTaskDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetTaskList(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.SelectTaskDTO)">
+            <summary>
+            获取任务信息集合
+            </summary>
+            <param name="selectTaskDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GenerateTaskListByRandom">
+            <summary>
+            随机生成几个任务
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.AddDriveTask(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.AddDriveTaskDTO)">
+            <summary>
+            新增行驶任务
+            </summary>
+            <param name="addDriveTaskDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetTransportTaskList(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.SelectTransportTaskDTO)">
+            <summary>
+            获取运输任务信息集合
+            </summary>
+            <param name="transportTaskDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetTransportTaskHistoryList(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.SelectTransportTaskHistoryDTO)">
+            <summary>
+            查询历史运输任务
+            </summary>
+            <param name="transportTaskHistoryDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetDriveTaskByNo(System.String)">
+            <summary>
+            根据id获取行驶列表
+            </summary>
+            <param name="DriveTaskNos"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetDriveTaskHistoryList(JshRCSWebApi.Infrastructure.Domain.DTO.SysEquipmentAndTask.SelectDriveTaskDTO)">
+            <summary>
+            查询历史行驶任务
+            </summary>
+            <param name="SelectDriveTaskDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetTaskAndRobotCount(System.Int32)">
+            <summary>
+            获取任务总数和空闲车辆数量
+            </summary>
+            <param name="Id">场景id</param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysEquipmentAndTask.TaskController.GetDetailedInfoFromTranTaskList">
+            <summary>
+            获取详细运输任务信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysMap.MapController.AddMap(System.Collections.Generic.List{JshRCSWebApi.Infrastructure.Domain.DTO.SysMap.AddMapDTO})">
+            <summary>
+            新增地图数据
+            </summary>
+            <param name="listmapDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.GetDepartmentList(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DepartmentSearchDTO)">
+            <summary>
+            获取部门列表(分页+树形显示)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.GetDepartmentNameAndIDList">
+            <summary>
+            获取部门名称和ID集合
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.GetDepartmentListByMutiCondtion(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DepartmentSearchByConditionDTO)">
+            <summary>
+            查询部门列表（分页 + 非树形）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.AddDepartment(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DepartmentAddDTO)">
+            <summary>
+            新增部门
+            </summary>
+            <param name="addDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.DeleteDepartment(System.Int32)">
+            <summary>
+            删除部门
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.UpdateDepartment(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DepartmentUpdateDTO)">
+            <summary>
+            修改部门
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.SelectDepartmentManager(System.Int32)">
+            <summary>
+            获取部门管理者
+            </summary>
+            <param name="sdid"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DepartmentController.SelectDepartmentUser(System.Int32)">
+            <summary>
+            获取部门用户
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DictionaryController.AddDictionary(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DictionaryAddDTO)">
+            <summary>
+            新增字典
+            </summary>
+            <param name="addDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DictionaryController.UpdateDictionary(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DictionaryUpdateDTO)">
+            <summary>
+            修改字典
+            </summary>
+            <param name="updateDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DictionaryController.DeleteDictionary(System.Int64)">
+            <summary>
+            删除字典
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DictionaryController.GetDictionaryList(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.DictionarySearchDTO)">
+            <summary>
+            获取字典集合
+            </summary>
+            <param name="searchDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.DictionaryController.GetDictionaryByKey(System.String)">
+            <summary>
+            根据key获取字典
+            </summary>
+            <param name="key"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.LogController.GetLogList(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.LogSearchDTO)">
+            <summary>
+            获取日志集合
+            </summary>
+            <param name="searchDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysService.LogController.DeleteLog(System.Int32)">
+            <summary>
+            删除日志
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.SeizeControl(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            抢占控制权 4005
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ReleaseContol(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            释放控制权 4006
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfigUltrasonic(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            配置超声 4130
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ClearGoodsShape(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            清除货物形状 4356
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.SetShelfShape(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            设置货架描述文件 4357
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfigGNSSToReverMode(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            配置 GNSS 为 Rover 模式 4462
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfigGNSSTODefaultBaudRate(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            配置 GNSS 默认波特率 4461
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfigActuatorParam(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            配置驱动器参数  4400 
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ResetGNSSHardwareConfig(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            重置 GNSS 硬件配置 4460
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.RemoveDynamicObstacle(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            移除动态障碍物 4352
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.DeleteMapOnVehicle(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            删除机器人上的地图 4012
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ModifyVehicleParamTemporarily(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            临时修改机器人参数 4100
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ModifyVehicleParamPermanently(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            永久修改机器人参数 4101
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.RestoreVehicleParamToDefaultValue(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            恢复机器人参数为默认值 4102
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfigPushPortOfVehicle(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            配置机器人推送端口 4091 
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.MotorClearFault(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            电机清错 4151
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.MotorCalibZero(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            电机标零 4150
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.UploadModleFileToVehicle(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            上传模型文件到机器人 4200
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.DownloadMapFromVehicle(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            从机器人下载地图 4011
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.UploadVehicleScript(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            上传机器人脚本 4021
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.DownloadVehicleScript(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            下载机器人脚本  4022
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.DeleteVehicleScript(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            删除机器人脚本 4023
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfigDI(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            配置 DI 4140 
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.SetCalibPushData(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            设置标定过程数据 4201
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ConfirmCalibData(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            确认标定数据 4202
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.AccordingToCalibTypeClearCalibData(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            根据标定类型清除标定数据 4203
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ClearRobotCSFile(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            清空 robot.cp 文件 4209
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.SetThridWarning(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            设置第三方 Warning 4802
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ClearThirdWaring(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            清除第三方Warning（用于清除 54900 的 Warning 报警码） 4803
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ClearVehicleAllError(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            清除机器人当前所有报错 4009
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.RuningInformationReset(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            运行信息复位 4450
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.SetThirdError(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            设置第三方 Error 4800
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ClearThirdError(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            清除第三方 Error(用于清除 52900 的 Error 报警码。) 4801
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.ClearShelfDescFile(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            清除货架描述文件 4356
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.InsertDynamicObstaclePosition(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            插入动态障碍物(机器人坐标系)  4350
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.InsertDynamicObstaclePosition2(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            插入动态障碍物(世界坐标系)  4351 
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.UploadJoystickBindKeymap(JshRCSWebApi.Infrastructure.Domain.DTO.SysVehicle.RequestDTO)">
+            <summary>
+            上传手柄自定义绑定事件 4470
+            </summary>
+            <param name="requestDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleConfigController.GetRobotConfigParams">
+            <summary>
+            获取机器人参数信息
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotNavState(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询机器人导航状态   1020
+            </summary>
+            <param name="vehicleDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotInfo(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询机器人信息
+            </summary>
+            <param name="vehicleDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotRunningInfo(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询机器人运行信息
+            </summary>
+            <param name="vehicleDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotLocation(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询定位状态  1021
+            </summary>
+            <param name="vehicleDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotBatteryState(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询机器人电池状态
+            </summary>
+            <param name="vehicleDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotReLocate(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            机器人重定位  2002
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.ComfirmLocation(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            确认定位正确  2003
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.GoTarget(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            执行路径导航  3051
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.Robotstation(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询地图的站点   1301 
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.RobotLocationNow(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询位置  1004
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.ClearErrorsAll(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            清除所有报错  4009
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.Robot_Status_Alarm(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询报警状态   1050
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.SysVehicle.VehicleController.Robot_Status_Task(System.Int32,System.String,System.String,System.Int32)">
+            <summary>
+            查询任务状态   1110
+            </summary>
+            <param name="number"></param>
+            <param name="askJson"></param>
+            <param name="vehicleIP"></param>
+            <param name="vehiclePort"></param>
+            <returns></returns>
+            
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.Tool.ToolController.UploadImage(Microsoft.AspNetCore.Http.IFormFile)">
+            <summary>
+            图片上传
+            </summary>
+            <param name="image">图片</param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Controllers.Tool.ToolController.DeleteImageByID(System.Int64)">
+            <summary>
+            删除图片
+            </summary>
+            <param name="ID">站点类型ID</param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Utility.JwtConfig.JwtManager.CreateJwtToken``1(``0)">
+            <summary>
+            创建加密JwtToken
+            </summary>
+            <param name="user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JshRCSWebApi.API.Utility.JwtConfig.JwtManager.CreateClaimList``1(``0)">
+            <summary>
+            创建包含用户信息的CalimList
+            </summary>
+            <param name="authUser"></param>
+            <returns></returns>
+        </member>
+        <member name="T:JshRCSWebApi.API.Utility.JwtConfig.User">
+            <summary>
+            用户注册
+            </summary>
+        </member>
+        <member name="P:JshRCSWebApi.API.Utility.JwtConfig.User.ID">
+            <summary>
+            用户编号
+            </summary>
+        </member>
+        <member name="P:JshRCSWebApi.API.Utility.JwtConfig.User.Name">
+            <summary>
+            用户名称
+            </summary>
+        </member>
+        <member name="M:JshRCSWebApi.API.Utility.SqlSugar.SqlsugarSetup.SetQueryFilter(SqlSugar.SqlSugarProvider)">
+            <summary>
+            添加全局过滤器
+            </summary>
+            <param name="provider"></param>
+        </member>
+        <member name="M:MenuController.GetMenuList(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.MenuSearchDTO)">
+            <summary>
+            获取菜单列表(树形-用于列表展示)
+            </summary>
+            <param name="searchDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.GetMenuIDAndTitleList">
+            <summary>
+            获取权限的ID和标题（树形-用于菜单权限分配）
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.AddMenu(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.MenuAddDTO)">
+            <summary>
+            新增菜单
+            </summary>
+            <param name="addDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.DeleteMenu(System.Int32)">
+            <summary>
+            删除菜单
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.UpdateMenu(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.MenuUpdateDTO)">
+            <summary>
+            修改菜单
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.MoveUpMenu(System.Int32)">
+            <summary>
+            菜单上移
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.MoveDownMenu(System.Int32)">
+            <summary>
+            菜单下移
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.GetParentsMenus">
+            <summary>
+            获取父级菜单
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:MenuController.GetMenuListByID(System.Int32)">
+            <summary>
+            根据ID获取菜单集合
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:RoleController.GetRoleList(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.RoleSearchDTO)">
+            <summary>
+            获取角色列表(分页展示表格)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:RoleController.GetRoleNameAndIDList(System.Int32)">
+            <summary>
+            获取角色名称和ID集合
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:RoleController.AddRole(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.RoleAddDTO)">
+            <summary>
+            新增角色
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:RoleController.UpdateRole(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.RoleUpdateDTO)">
+            <summary>
+            修改角色
+            </summary>
+            <param name="roleDTO"></param>
+            <returns></returns>
+        </member>
+        <member name="M:RoleController.DeleteRole(System.Int32)">
+            <summary>
+            删除角色
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:RoleController.UpdateUserJurisdiction(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.RoleUpdateJurisdiction)">
+            <summary>
+            修改角色权限
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.Login(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.UserLoginDTO)">
+            <summary>
+            登录
+            </summary>
+            <param name="userLogin">用户账号、密码、卡号</param>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.GetUserInfo">
+            <summary>
+            获取用户
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.AddUser(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.UserAddDTO)">
+            <summary>
+            新增用户
+            </summary>
+            <param name="user"></param>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.UpdateUser(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.UserUpdateDTO)">
+            <summary>
+            修改用户
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.GetUserList(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.UserSearchDTO)">
+            <summary>
+            获取用户列表
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.GetUserInfoByID(System.Int64)">
+            <summary>
+            通过ID获取用户信息
+            </summary>
+            <param name="id"></param>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.DeleteUser(System.Int64)">
+            <summary>
+            删除用户
+            </summary>
+            <param name="ID"></param>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.UpdateUserPWD(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.UserUpdatePwdDTO)">
+            <summary>
+            修改用户密码
+            </summary>
+            <param name="ID"></param>
+            <param name="PWD"></param>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.UpdateUserJurisdiction(JshRCSWebApi.Infrastructure.Domain.DTO.SysService.UserUpdateJurisdictionDTO)">
+            <summary>
+            修改用户权限
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.GetUserAndRoleAllJurisdiction">
+            <summary>
+            获取用户和角色所有菜单权限
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:UserController.LogOut">
+            <summary>
+            用户退出
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:GlobalExceptionMiddleware.InvokeAsync(Microsoft.AspNetCore.Http.HttpContext)">
+            <summary>
+            执行中间件
+            </summary>
+            <param name="httpContext"></param>
+            <returns></returns>
+        </member>
+        <member name="M:GlobalExceptionMiddleware.HandleExceptionAsync(Microsoft.AspNetCore.Http.HttpContext,System.Exception)">
+            <summary>
+            异步处理异常
+            </summary>
+            <param name="context"></param>
+            <param name="ex"></param>
+            <returns></returns>
+        </member>
+        <member name="T:DatetimeJsonConverter">
+            <summary>
+            格式化返回的时间格式
+            </summary>
+        </member>
+    </members>
+</doc>

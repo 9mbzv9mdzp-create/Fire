@@ -1,0 +1,629 @@
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Configs\log4net.config
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.Development.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.Development.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.staticwebassets.endpoints.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.exe
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.deps.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.runtimeconfig.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.xml
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Configuration.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Extensions.DependencyInjection.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Google.Protobuf.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\IGeekFan.AspNetCore.Knife4jUI.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JWT.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\log4net.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.Sqlite.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySql.Data.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySqlConnector.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Npgsql.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.DependencyInjection.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.Hosting.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.Sinks.File.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Common.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Interfaces.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Redis.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Text.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ICSharpCode.SharpZipLib.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.batteries_v2.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.core.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.provider.e_sqlite3.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.IOC.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\DmProvider.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Kdbndp.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\StackExchange.Redis.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Drawing.Common.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Linq.Dynamic.Core.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Runtime.Caching.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Permissions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Text.Json.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Windows.Extensions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-x64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\browser-wasm\nativeassets\net6.0\e_sqlite3.a
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-armel\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-mips64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-s390x\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x64\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x86\native\libe_sqlite3.so
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\e_sqlite3.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\e_sqlite3.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\e_sqlite3.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\e_sqlite3.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.AssemblyReference.cache
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfoInputs.cache
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfo.cs
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.CoreCompileInputs.cache
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\scopedcss\bundle\JshRCSWebApi.API.styles.css
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.development.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssets.props
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.build.JshRCSWebApi.API.props
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.JshRCSWebApi.API.props
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.JshRCSWebApi.API.props
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.pack.json
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWe.F9BB140B.Up2Date
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\refint\JshRCSWebApi.API.dll
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.pdb
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.genruntimeconfig.cache
+C:\Users\11237\Documents\WeChat Files\wxid_t60db12zw4rl12\FileStorage\File\2025-09\JSH_FIRE0812\JSH_FIRE0812\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\ref\JshRCSWebApi.API.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Configs\log4net.config
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.Development.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.Development.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.staticwebassets.endpoints.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.exe
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.deps.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.runtimeconfig.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.xml
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Configuration.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Extensions.DependencyInjection.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Google.Protobuf.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\IGeekFan.AspNetCore.Knife4jUI.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JWT.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\log4net.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.Sqlite.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySql.Data.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySqlConnector.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Npgsql.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.DependencyInjection.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.Hosting.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.Sinks.File.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Common.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Interfaces.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Redis.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Text.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ICSharpCode.SharpZipLib.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.batteries_v2.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.core.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.IOC.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\DmProvider.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Kdbndp.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Linq.Dynamic.Core.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Runtime.Caching.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Text.Json.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-x64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\browser-wasm\nativeassets\net6.0\e_sqlite3.a
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.AssemblyReference.cache
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfoInputs.cache
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfo.cs
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.CoreCompileInputs.cache
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cs
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cache
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\scopedcss\bundle\JshRCSWebApi.API.styles.css
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.development.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.build.JshRCSWebApi.API.props
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.JshRCSWebApi.API.props
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.JshRCSWebApi.API.props
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.pack.json
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWe.F9BB140B.Up2Date
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\refint\JshRCSWebApi.API.dll
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.pdb
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.genruntimeconfig.cache
+D:\微信接收文件\xwechat_files\wxid_t60db12zw4rl12_4de9\msg\file\2025-09\JSH_FIRE0917\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\ref\JshRCSWebApi.API.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Configs\log4net.config
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.Development.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.Development.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.staticwebassets.endpoints.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.exe
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.deps.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.runtimeconfig.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.xml
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Configuration.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Extensions.DependencyInjection.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Google.Protobuf.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\IGeekFan.AspNetCore.Knife4jUI.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JWT.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\log4net.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.Sqlite.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.OpenApi.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySql.Data.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySqlConnector.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Npgsql.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.DependencyInjection.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.Hosting.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.Sinks.File.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Common.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Interfaces.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Redis.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Text.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ICSharpCode.SharpZipLib.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.batteries_v2.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.core.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.provider.e_sqlite3.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.IOC.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\DmProvider.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Kdbndp.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\StackExchange.Redis.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Drawing.Common.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Linq.Dynamic.Core.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Runtime.Caching.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Permissions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Text.Json.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Windows.Extensions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-x64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\browser-wasm\nativeassets\net6.0\e_sqlite3.a
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-armel\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-mips64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-s390x\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x64\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x86\native\libe_sqlite3.so
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\e_sqlite3.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\e_sqlite3.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\e_sqlite3.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\e_sqlite3.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.AssemblyReference.cache
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.GeneratedMSBuildEditorConfig.editorconfig
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfoInputs.cache
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfo.cs
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.CoreCompileInputs.cache
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cs
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cache
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\scopedcss\bundle\JshRCSWebApi.API.styles.css
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.development.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssets.props
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.build.JshRCSWebApi.API.props
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.JshRCSWebApi.API.props
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.JshRCSWebApi.API.props
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.pack.json
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWe.F9BB140B.Up2Date
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\refint\JshRCSWebApi.API.dll
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.pdb
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.genruntimeconfig.cache
+E:\新建文件夹\JSH_FIRE0917(1)\JSH_FIRE0917\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\ref\JshRCSWebApi.API.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.AssemblyReference.cache
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.GeneratedMSBuildEditorConfig.editorconfig
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfoInputs.cache
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.AssemblyInfo.cs
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.csproj.CoreCompileInputs.cache
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cs
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.MvcApplicationPartsAssemblyInfo.cache
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\refint\JshRCSWebApi.API.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Configs\log4net.config
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.Development.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.Development.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\WcsWebApiConfig.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.staticwebassets.endpoints.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.exe
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\appsettings.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.deps.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.runtimeconfig.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.API.xml
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Configuration.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Autofac.Extensions.DependencyInjection.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Google.Protobuf.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\IGeekFan.AspNetCore.Knife4jUI.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JWT.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\log4net.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.JsonPatch.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.AspNetCore.Mvc.NewtonsoftJson.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.SqlClient.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Data.Sqlite.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.DotNet.PlatformAbstractions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Caching.Memory.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.DependencyModel.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Logging.Log4Net.AspNetCore.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Options.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Extensions.Primitives.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Identity.Client.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Logging.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.IdentityModel.Tokens.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.OpenApi.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySql.Data.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\MySqlConnector.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Newtonsoft.Json.Bson.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Npgsql.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Oracle.ManagedDataAccess.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Pipelines.Sockets.Unofficial.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.DependencyInjection.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Quartz.Extensions.Hosting.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Serilog.Sinks.File.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Common.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Interfaces.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Redis.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ServiceStack.Text.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\ICSharpCode.SharpZipLib.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.batteries_v2.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.core.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SQLitePCLRaw.provider.e_sqlite3.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.IOC.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\SqlSugar.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\DmProvider.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Kdbndp.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\StackExchange.Redis.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Configuration.ConfigurationManager.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.DirectoryServices.Protocols.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Drawing.Common.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.IdentityModel.Tokens.Jwt.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Linq.Dynamic.Core.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Runtime.Caching.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Security.Permissions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Text.Json.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\System.Windows.Extensions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-arm64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\alpine-x64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\browser-wasm\nativeassets\net6.0\e_sqlite3.a
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-arm64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-armel\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-mips64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-arm64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-musl-x64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-ppc64le\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-s390x\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x64\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux-x86\native\libe_sqlite3.so
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-arm64\native\libe_sqlite3.dylib
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\maccatalyst-x64\native\libe_sqlite3.dylib
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-arm64\native\libe_sqlite3.dylib
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx-x64\native\libe_sqlite3.dylib
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm\native\e_sqlite3.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-arm64\native\e_sqlite3.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x64\native\e_sqlite3.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win-x86\native\e_sqlite3.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Diagnostics.PerformanceCounter.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\linux\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\osx\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.DirectoryServices.Protocols.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\netstandard2.0\System.Runtime.Caching.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Infrastructure.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Quartz.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.ServiceImpl.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Service.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.SqlSugarDB.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\JshRCSWebApi.Util.pdb
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\scopedcss\bundle\JshRCSWebApi.API.styles.css
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.development.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssets.props
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.JshRCSWebApi.API.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.build.JshRCSWebApi.API.props
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildMultiTargeting.JshRCSWebApi.API.props
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets\msbuild.buildTransitive.JshRCSWebApi.API.props
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.pack.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWe.F9BB140B.Up2Date
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\JshRCSWebApi.API.genruntimeconfig.cache
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\ref\JshRCSWebApi.API.dll
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\bin\Debug\net6.0\libman.json
+D:\发布\JSH_FIRE 20251113\JSH_FIRE 20251113\JshRCSWebApi\JshRCSWebApi.API\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
