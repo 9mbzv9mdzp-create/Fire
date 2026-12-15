@@ -1,0 +1,61 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.6.33829.357
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.API", "JshRCSWebApi.API.csproj", "{164F6976-3580-42AD-9B8A-A37F4FB77BB1}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.Service", "..\JshRCSWebApi.Service\JshRCSWebApi.Service.csproj", "{0DA2D13E-9F83-43B5-9848-21C9BF4E6184}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.ServiceImpl", "..\JshRCSWebApi.ServiceImpl\JshRCSWebApi.ServiceImpl.csproj", "{10BEF98E-6FCF-4AF3-B7BE-F035AC030DAB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.SqlSugarDB", "..\JshRCSWebApi.SqlSugarDB\JshRCSWebApi.SqlSugarDB.csproj", "{F1313DAC-FC6D-464F-89F9-F3E2DBD57E55}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.Util", "..\JshRCSWebApi.Util\JshRCSWebApi.Util.csproj", "{953F1CAF-48C2-4658-8696-2E0BEB0C8DE2}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.Infrastructure", "..\JshRCSWebApi.Infrastructure\JshRCSWebApi.Infrastructure.csproj", "{4652026A-B045-4F29-B42E-FE13C5BDA947}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "JshRCSWebApi.Quartz", "..\JshRCSWebApi.Quartz\JshRCSWebApi.Quartz.csproj", "{BEC45CAB-908E-41EB-BA04-661BC621D7C2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{164F6976-3580-42AD-9B8A-A37F4FB77BB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{164F6976-3580-42AD-9B8A-A37F4FB77BB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{164F6976-3580-42AD-9B8A-A37F4FB77BB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{164F6976-3580-42AD-9B8A-A37F4FB77BB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0DA2D13E-9F83-43B5-9848-21C9BF4E6184}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0DA2D13E-9F83-43B5-9848-21C9BF4E6184}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0DA2D13E-9F83-43B5-9848-21C9BF4E6184}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0DA2D13E-9F83-43B5-9848-21C9BF4E6184}.Release|Any CPU.Build.0 = Release|Any CPU
+		{10BEF98E-6FCF-4AF3-B7BE-F035AC030DAB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10BEF98E-6FCF-4AF3-B7BE-F035AC030DAB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10BEF98E-6FCF-4AF3-B7BE-F035AC030DAB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10BEF98E-6FCF-4AF3-B7BE-F035AC030DAB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1313DAC-FC6D-464F-89F9-F3E2DBD57E55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1313DAC-FC6D-464F-89F9-F3E2DBD57E55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1313DAC-FC6D-464F-89F9-F3E2DBD57E55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1313DAC-FC6D-464F-89F9-F3E2DBD57E55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{953F1CAF-48C2-4658-8696-2E0BEB0C8DE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{953F1CAF-48C2-4658-8696-2E0BEB0C8DE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{953F1CAF-48C2-4658-8696-2E0BEB0C8DE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{953F1CAF-48C2-4658-8696-2E0BEB0C8DE2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4652026A-B045-4F29-B42E-FE13C5BDA947}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4652026A-B045-4F29-B42E-FE13C5BDA947}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4652026A-B045-4F29-B42E-FE13C5BDA947}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4652026A-B045-4F29-B42E-FE13C5BDA947}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BEC45CAB-908E-41EB-BA04-661BC621D7C2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BEC45CAB-908E-41EB-BA04-661BC621D7C2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BEC45CAB-908E-41EB-BA04-661BC621D7C2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BEC45CAB-908E-41EB-BA04-661BC621D7C2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {617D54A3-A9B4-49B4-8702-B9FBFB421B20}
+	EndGlobalSection
+EndGlobal
